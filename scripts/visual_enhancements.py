@@ -392,7 +392,7 @@ def generate_enhanced_personal():
 
     elements = card_base(
         340,
-        "09 // SIDE QUESTS",
+        "11 // SIDE QUESTS",
         "Beyond the code"
     )
 

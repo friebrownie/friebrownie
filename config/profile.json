@@ -1,0 +1,43 @@
+{
+    "profile": {
+        "username": "friebrownie",
+        "alias": "Liberato",
+        "country": "Ecuador",
+        "theme": "Blue Ocean",
+        "version": "2.0.0",
+        "edition": "Grand Line"
+    },
+    "favorites": {
+        "color": "Blue",
+        "food": "Encebollado",
+        "games": [
+            "Elden Ring",
+            "Dark Souls",
+            "Minecraft",
+            "Counter-Strike",
+            "Fortnite"
+        ],
+        "anime": [
+            "One Piece"
+        ],
+        "artists": [
+            "Julio Jaramillo"
+        ],
+        "characters": [
+            "Monkey D. Luffy"
+        ],
+        "genres": [
+            "Horror",
+            "Sci-Fi",
+            "Action",
+            "Comedy",
+            "Fantasy",
+            "Romance"
+        ]
+    },
+    "encebollado": {
+        "counter": 1,
+        "rarity": "Legendary",
+        "energy": 100
+    }
+}

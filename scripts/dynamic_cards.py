@@ -438,7 +438,7 @@ def generate_projects():
 
     elements = card_base(
         565,
-        "08 // PROJECT ARCHIVE",
+        "09 // PROJECT ARCHIVE",
         "Featured projects"
     )
 
