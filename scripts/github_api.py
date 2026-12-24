@@ -13,7 +13,7 @@ from urllib.parse import urlencode
 USERNAME = "friebrownie"
 API_URL = "https://api.github.com"
 
-TOKEN = os.getenv("GITHUB_TOKEN")
+TOKEN = os.getenv("PROFILE_REST_TOKEN")
 
 HEADERS = {
     "Accept": "application/vnd.github+json",
@@ -150,6 +150,9 @@ def get_recent_activity(limit=6):
     for event in events:
 
         if event["type"] != "PushEvent":
+            continue
+
+        if event["repo"]["name"].lower() == f"{USERNAME}/{USERNAME}".lower():
             continue
 
         payload = event.get("payload", {})

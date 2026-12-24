@@ -1,5 +1,6 @@
 import os
 import json
+from pathlib import Path
 
 from datetime import date, timedelta, datetime, timezone
 from urllib.request import Request, urlopen
@@ -173,6 +174,11 @@ def generate_contributions():
 
     if calendar is None:
 
+        existing = Path(__file__).resolve().parent.parent / "assets" / "contributions.svg"
+        if existing.exists() and existing.stat().st_size and "Awaiting GitHub authentication" not in existing.read_text(encoding="utf-8"):
+            print("[INFO] Preserving last contribution snapshot (no token).")
+            return
+
         elements.append(
             text(
                 500, 150,
@@ -221,6 +227,7 @@ def generate_contributions():
 
     # Calendar grid
 
+    last_month = None
     for col, week in enumerate(weeks):
 
         for day in week["contributionDays"]:
@@ -253,20 +260,13 @@ def generate_contributions():
                 )
             )
 
-        if col % 4 == 0 and week["contributionDays"]:
-
-            month = date.fromisoformat(
-                week["contributionDays"][0]["date"]
-            ).strftime("%b")
-
-            elements.append(
-                text(
-                    65 + col * 16,
-                    98,
-                    month,
-                    11, MUTED
-                )
-            )
+        for day in week["contributionDays"]:
+            d = date.fromisoformat(day["date"])
+            month = (d.year, d.month)
+            if month != last_month:
+                elements.append(text(65 + col * 16, 98, d.strftime("%b"), 11, MUTED))
+                last_month = month
+                break
 
     # Day labels
 

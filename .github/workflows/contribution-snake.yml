@@ -1,0 +1,22 @@
+name: Preview Contribution Snake
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: python scripts/animations.py
+      - run: python scripts/animated_gifs.py
+      - uses: actions/upload-artifact@v5
+        with:
+          name: contribution-snake-preview
+          path: |
+            assets/contribution-snake.svg
+            assets/contribution-snake.gif
