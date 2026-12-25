@@ -13,7 +13,6 @@
 <rect x="934" y="24" width="9" height="9" rx="1" fill="#7DD3FC" opacity="1"/>
 <rect x="947" y="24" width="9" height="9" rx="1" fill="#BAE6FD" opacity="1"/>
 <rect x="960" y="24" width="9" height="9" rx="1" fill="#E0F2FE" opacity="1"/>
-<rect x="65" y="174" width="13" height="13" rx="2" fill="#101E30" opacity="1"/>
 <rect x="65" y="190" width="13" height="13" rx="2" fill="#101E30" opacity="1"/>
 <rect x="65" y="206" width="13" height="13" rx="2" fill="#101E30" opacity="1"/>
 <text x="65" y="98" font-family="monospace" font-size="11" fill="#94A3B8" font-weight="normal" text-anchor="start">Dec</text>
@@ -379,7 +378,7 @@
 <rect x="865" y="174" width="13" height="13" rx="2" fill="#101E30" opacity="1"/>
 <rect x="865" y="190" width="13" height="13" rx="2" fill="#101E30" opacity="1"/>
 <rect x="865" y="206" width="13" height="13" rx="2" fill="#101E30" opacity="1"/>
-<rect x="881" y="110" width="13" height="13" rx="2" fill="#1688BD" opacity="1"/>
+<rect x="881" y="110" width="13" height="13" rx="2" fill="#103B60" opacity="1"/>
 <rect x="881" y="126" width="13" height="13" rx="2" fill="#101E30" opacity="1"/>
 <rect x="881" y="142" width="13" height="13" rx="2" fill="#101E30" opacity="1"/>
 <rect x="881" y="158" width="13" height="13" rx="2" fill="#101E30" opacity="1"/>
@@ -387,14 +386,15 @@
 <rect x="881" y="190" width="13" height="13" rx="2" fill="#101E30" opacity="1"/>
 <rect x="881" y="206" width="13" height="13" rx="2" fill="#101E30" opacity="1"/>
 <rect x="897" y="110" width="13" height="13" rx="2" fill="#101E30" opacity="1"/>
-<rect x="897" y="126" width="13" height="13" rx="2" fill="#155D91" opacity="1"/>
+<rect x="897" y="126" width="13" height="13" rx="2" fill="#103B60" opacity="1"/>
 <rect x="897" y="142" width="13" height="13" rx="2" fill="#101E30" opacity="1"/>
-<rect x="897" y="158" width="13" height="13" rx="2" fill="#1688BD" opacity="1"/>
+<rect x="897" y="158" width="13" height="13" rx="2" fill="#103B60" opacity="1"/>
 <rect x="897" y="174" width="13" height="13" rx="2" fill="#38BDF8" opacity="1"/>
+<rect x="897" y="190" width="13" height="13" rx="2" fill="#101E30" opacity="1"/>
 <text x="20" y="136" font-family="monospace" font-size="11" fill="#94A3B8" font-weight="normal" text-anchor="start">Mon</text>
 <text x="20" y="168" font-family="monospace" font-size="11" fill="#94A3B8" font-weight="normal" text-anchor="start">Wed</text>
 <text x="20" y="200" font-family="monospace" font-size="11" fill="#94A3B8" font-weight="normal" text-anchor="start">Fri</text>
-<text x="140" y="258" font-family="monospace" font-size="25" fill="#38BDF8" font-weight="bold" text-anchor="middle">24</text>
+<text x="140" y="258" font-family="monospace" font-size="25" fill="#38BDF8" font-weight="bold" text-anchor="middle">41</text>
 <text x="140" y="280" font-family="monospace" font-size="13" fill="#94A3B8" font-weight="normal" text-anchor="middle">Contributions</text>
 <text x="380" y="258" font-family="monospace" font-size="25" fill="#38BDF8" font-weight="bold" text-anchor="middle">2d</text>
 <text x="380" y="280" font-family="monospace" font-size="13" fill="#94A3B8" font-weight="normal" text-anchor="middle">Current streak</text>
