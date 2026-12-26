@@ -29,7 +29,7 @@
 <img src="./assets/spotify.svg" width="100%" alt="Music station"/>
 <br/>
 <!-- SPOTIFY_LINK_START -->
-<a href="https://open.spotify.com/track/6wGeGOIFZmQHtVLRa5gZB5">Listen on Spotify</a>
+<a href="https://open.spotify.com/track/6jfSKVrz7yphqHZNQncaup">Listen on Spotify</a>
 <!-- SPOTIFY_LINK_END -->
 <br/>
 <img src="./assets/personal.svg" width="100%" alt="Beyond the code"/>
