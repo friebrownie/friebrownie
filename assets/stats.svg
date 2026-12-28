@@ -14,7 +14,7 @@
 <rect x="947" y="24" width="9" height="9" rx="1" fill="#BAE6FD" opacity="1"/>
 <rect x="960" y="24" width="9" height="9" rx="1" fill="#E0F2FE" opacity="1"/>
 <rect x="25" y="90" width="150" height="210" rx="8" fill="#0D1625" opacity="1"/>
-<text x="100" y="120" font-family="monospace" font-size="24" fill="#E2E8F0" font-weight="bold" text-anchor="middle">6</text>
+<text x="100" y="120" font-family="monospace" font-size="24" fill="#E2E8F0" font-weight="bold" text-anchor="middle">7</text>
 <rect x="70" y="252" width="10" height="10" rx="1" fill="#081321" opacity="1"/>
 <rect x="82" y="252" width="10" height="10" rx="1" fill="#081321" opacity="1"/>
 <rect x="94" y="252" width="10" height="10" rx="1" fill="#081321" opacity="1"/>
@@ -25,11 +25,11 @@
 <rect x="94" y="240" width="10" height="10" rx="1" fill="#0C2038" opacity="1"/>
 <rect x="106" y="240" width="10" height="10" rx="1" fill="#0C2038" opacity="1"/>
 <rect x="118" y="240" width="10" height="10" rx="1" fill="#0C2038" opacity="1"/>
-<rect x="70" y="228" width="10" height="10" rx="1" fill="#1E3048" opacity="1"/>
-<rect x="82" y="228" width="10" height="10" rx="1" fill="#1E3048" opacity="1"/>
-<rect x="94" y="228" width="10" height="10" rx="1" fill="#1E3048" opacity="1"/>
-<rect x="106" y="228" width="10" height="10" rx="1" fill="#1E3048" opacity="1"/>
-<rect x="118" y="228" width="10" height="10" rx="1" fill="#1E3048" opacity="1"/>
+<rect x="70" y="228" width="10" height="10" rx="1" fill="#103B60" opacity="1"/>
+<rect x="82" y="228" width="10" height="10" rx="1" fill="#103B60" opacity="1"/>
+<rect x="94" y="228" width="10" height="10" rx="1" fill="#103B60" opacity="1"/>
+<rect x="106" y="228" width="10" height="10" rx="1" fill="#103B60" opacity="1"/>
+<rect x="118" y="228" width="10" height="10" rx="1" fill="#103B60" opacity="1"/>
 <rect x="70" y="216" width="10" height="10" rx="1" fill="#1E3048" opacity="1"/>
 <rect x="82" y="216" width="10" height="10" rx="1" fill="#1E3048" opacity="1"/>
 <rect x="94" y="216" width="10" height="10" rx="1" fill="#1E3048" opacity="1"/>
