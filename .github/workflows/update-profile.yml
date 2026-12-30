@@ -1,50 +1,32 @@
-name: Update Friebrownie Profile
+name: Refresh Blue Ocean
 on:
   schedule:
-    - cron: '0 11 * * *'
+    - cron: '27 12 * * 1'
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'scripts/**'
-      - 'config/**'
-      - 'assets/icons/**'
-      - 'assets/avatar.png'
-      - 'requirements.txt'
-      - '.github/workflows/update-profile.yml'
+
 permissions:
   contents: write
+
 concurrency:
   group: friebrownie-profile
   cancel-in-progress: false
+
 jobs:
-  update-profile:
-    if: github.ref == 'refs/heads/main'
+  refresh:
+    if: github.ref == 'refs/heads/main' && github.repository == 'friebrownie/friebrownie'
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v5
-        with:
-          ref: main
-      - uses: actions/setup-python@v6
-        with:
-          python-version: '3.12'
-      - run: python -m pip install -r requirements.txt
-      - name: Generate and validate all cards
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Read public activity and PR status
         env:
           GITHUB_TOKEN: ${{ github.token }}
-          SPOTIFY_CLIENT_ID: ${{ vars.SPOTIFY_ENABLED == 'true' && secrets.SPOTIFY_CLIENT_ID || '' }}
-          SPOTIFY_CLIENT_SECRET: ${{ vars.SPOTIFY_ENABLED == 'true' && secrets.SPOTIFY_CLIENT_SECRET || '' }}
-          SPOTIFY_REFRESH_TOKEN: ${{ vars.SPOTIFY_ENABLED == 'true' && secrets.SPOTIFY_REFRESH_TOKEN || '' }}
-        run: python scripts/update_all.py
-      - name: Publish updated cards
+        run: python3 scripts/update_all.py
+      - name: Publish changed figures only
         run: |
+          git add -- README.md assets/activity.svg
+          git diff --cached --quiet && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/*.svg assets/*.gif README.md
-          if git diff --cached --quiet; then
-            echo 'No changes detected.'
-          else
-            git commit -m 'chore: refresh Grand Line profile cards'
-            git push origin HEAD:main
-          fi
+          git commit -m 'chore: refresh public GitHub activity'
+          git push origin HEAD:main
