@@ -46,10 +46,8 @@ I build web apps and APIs. I’m interested in database design and cybersecurity
 
 <!-- pulls:start -->
 
-| Pull request | Contribution | Status |
-| --- | --- | --- |
-| [Argus #1246](https://github.com/Ray-lea/Argus/pull/1246) | Clarified keyboard shortcuts across 13 README languages. | Open |
-| [UI UX Pro Max #914](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/914) | Translated the README into Spanish and linked it from the language menu. | Open |
+- **[Argus #1246](https://github.com/Ray-lea/Argus/pull/1246)** · `Open` — Clarified keyboard shortcuts across 13 README languages.
+- **[UI UX Pro Max #914](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/914)** · `Open` — Translated the README into Spanish and linked it from the language menu.
 
 <!-- pulls:end -->
 

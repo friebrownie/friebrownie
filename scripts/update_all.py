@@ -30,13 +30,13 @@ def status(data):
 
 
 def render_pulls():
-    rows = ["| Pull request | Contribution | Status |", "| --- | --- | --- |"]
+    rows = []
     for repo, number, name, description in PULLS:
         pr = get(f"repos/{repo}/pulls/{number}")
         if pr["user"]["login"] != USER:
             raise ValueError("Unexpected author")
         link = f"[{name} #{number}](https://github.com/{repo}/pull/{number})"
-        rows.append(f"| {link} | {description} | {status(pr)} |")
+        rows.append(f"- **{link}** · `{status(pr)}` — {description}")
     return "\n".join(rows)
 
 
