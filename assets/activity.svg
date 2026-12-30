@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="570" height="106" viewBox="0 0 570 106">
-<title>9 Public repos, 7 Languages, 6 Public PRs</title>
+<title>9 Public repos, 7 Languages, 7 Public PRs</title>
 <rect width="570" height="106" rx="14" fill="#0b192b"/>
 <path d="M190 20v66M380 20v66" stroke="#294765"/>
 <g font-family="Arial, sans-serif" text-anchor="middle">
@@ -7,6 +7,6 @@
 <text x="95" y="82" font-size="25" fill="#dceaff">Public repos</text>
 <text x="285" y="51" font-weight="bold" font-size="38" fill="#70d6ff">7</text>
 <text x="285" y="82" font-size="25" fill="#dceaff">Languages</text>
-<text x="475" y="51" font-weight="bold" font-size="38" fill="#70d6ff">6</text>
+<text x="475" y="51" font-weight="bold" font-size="38" fill="#70d6ff">7</text>
 <text x="475" y="82" font-size="25" fill="#dceaff">Public PRs</text>
 </g></svg>

@@ -53,7 +53,7 @@ I build web apps and APIs. I’m interested in database design and cybersecurity
 
 ## GitHub activity
 
-<img src="./assets/activity.svg" width="570" alt="9 Public repos, 7 Languages, 6 Public PRs">
+<img src="./assets/activity.svg" width="570" alt="9 Public repos, 7 Languages, 7 Public PRs">
 
 ## Let's connect
 
